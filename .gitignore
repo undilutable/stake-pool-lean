@@ -1,2 +1,5 @@
 .lake/
 target/
+.vercel/
+.vercel
+.env*
