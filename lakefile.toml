@@ -1,0 +1,9 @@
+name = "stake-pool-lean"
+defaultTargets = ["Undilutable", "difftest"]
+
+[[lean_lib]]
+name = "Undilutable"
+
+[[lean_exe]]
+name = "difftest"
+root = "DiffTest"
