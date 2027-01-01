@@ -41,13 +41,31 @@ It is `undilutable` in [`Undilutable.lean`](Undilutable.lean). Also proved there
 that its model gives the same answers. That is testing, not proof, and it covers the
 calculations in `state.rs`, not the handlers.
 
-## Run it
+## Verify it yourself
 
-Needs Lean 4.36.0 and Rust. No Mathlib.
+Check the proof. This needs only [Lean](https://lean-lang.org/install/); the right
+version (4.36.0) is picked from `lean-toolchain`. No Mathlib.
+
+```sh
+git clone https://github.com/undilutable/stake-pool-lean
+cd stake-pool-lean
+lake build Undilutable
+```
+
+`Build completed successfully` means Lean accepted every step. The build fails if any
+theorem named above uses `sorry` or an axiom beyond Lean's standard ones.
+
+Lean can't tell you that the theorem says the right thing. For that, read `Pool`,
+`Step` and `undilutable` in [`Undilutable.lean`](Undilutable.lean) against `processor.rs`.
+
+To also compare the model with the real Rust code, install
+[Rust](https://rustup.rs) and run:
 
 ```sh
 ./check.sh
 ```
+
+It should end with `1000000 cases agree`.
 
 ## Prior work
 

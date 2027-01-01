@@ -496,4 +496,19 @@ theorem first_deposit_inflation :
 /-- info: 'Undilutable.undilutable' depends on axioms: [propext, Quot.sound] -/
 #guard_msgs in #print axioms undilutable
 
+/-- info: 'Undilutable.Fee.apply_total' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs in #print axioms Fee.apply_total
+
+/-- info: 'Undilutable.mintFor_eq' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs in #print axioms mintFor_eq
+
+/-- info: 'Undilutable.payoutFor_eq' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs in #print axioms payoutFor_eq
+
+/-- info: 'Undilutable.depositor_loss_lt_one_token' depends on axioms: [propext, Quot.sound] -/
+#guard_msgs in #print axioms depositor_loss_lt_one_token
+
+/-- info: 'Undilutable.first_deposit_inflation' does not depend on any axioms -/
+#guard_msgs in #print axioms first_deposit_inflation
+
 end Undilutable
